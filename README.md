@@ -16,6 +16,20 @@ Obsidian runs a physics simulation every time the graph is opened, so nodes drif
 - Renamed and moved notes keep their place. So do nodes hidden by a filter.
 - On first launch, positions are imported from the Persistent Graph plugin if its data is found.
 
+### Mouse and keyboard
+
+| Action | Result |
+|---|---|
+| Shift + drag a node | Moves it with everything that hangs on it. The main part of the graph stays |
+| Alt + click a node | Adds it to the selection or removes it |
+| Alt + drag from empty space | Selects nodes with a box |
+| Drag a selected node | Moves the whole selection |
+| Click empty space or Esc | Clears the selection |
+| Ctrl + Z | Undoes the last move or circle |
+| Ctrl + Y or Ctrl + Shift + Z | Redoes it |
+
+On macOS, use Option instead of Alt and Cmd instead of Ctrl.
+
 ### Commands
 
 | Command | What it does |
@@ -23,6 +37,8 @@ Obsidian runs a physics simulation every time the graph is opened, so nodes drif
 | Toggle fixed positions | Switches between the fixed graph and the usual behaviour |
 | Rearrange nodes | Runs the physics once and saves the new layout |
 | Restore previous layout | Undoes the last rearrangement |
+| Arrange in a circle | Puts the selected notes in an even circle around the most linked one. Also in the right-click menu of a node |
+| Undo node move, Redo node move | Same as Ctrl + Z and Ctrl + Y |
 
 ### Installation
 
@@ -52,6 +68,20 @@ Obsidian runs a physics simulation every time the graph is opened, so nodes drif
 - Переименованные и перемещённые заметки остаются на месте, как и узлы, скрытые фильтром.
 - При первом запуске позиции переносятся из плагина Persistent Graph, если его данные найдены.
 
+### Мышь и клавиатура
+
+| Действие | Результат |
+|---|---|
+| Shift + перетаскивание узла | Двигает его вместе со всем, что на нём висит. Основная часть графа стоит на месте |
+| Alt + щелчок по узлу | Добавляет его к выделению или убирает |
+| Alt + перетаскивание по пустому месту | Выделяет узлы рамкой |
+| Перетаскивание выделенного узла | Двигает всё выделенное |
+| Щелчок по пустому месту или Esc | Снимает выделение |
+| Ctrl + Z | Отменяет последнее перемещение или круг |
+| Ctrl + Y или Ctrl + Shift + Z | Повторяет его |
+
+На macOS вместо Alt используйте Option, вместо Ctrl — Cmd.
+
 ### Команды
 
 | Команда | Что делает |
@@ -59,6 +89,8 @@ Obsidian runs a physics simulation every time the graph is opened, so nodes drif
 | Включить или выключить фиксацию | Переключает между неподвижным графом и обычным поведением |
 | Расставить заново | Один раз запускает физику и запоминает новую раскладку |
 | Вернуть предыдущую раскладку | Отменяет последнюю расстановку |
+| Расставить по кругу | Ставит выделенные заметки ровным кругом вокруг самой связанной из них. Есть и в меню узла по правой кнопке |
+| Отменить или повторить перемещение узлов | То же, что Ctrl + Z и Ctrl + Y |
 
 ### Установка
 

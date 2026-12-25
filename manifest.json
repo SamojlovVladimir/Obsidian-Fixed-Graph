@@ -1,7 +1,7 @@
 {
 	"id": "fixed-graph",
 	"name": "Fixed Graph",
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"minAppVersion": "1.8.7",
 	"description": "Keeps the nodes of the global graph exactly where you left them.",
 	"author": "SamojlovVladimir",
